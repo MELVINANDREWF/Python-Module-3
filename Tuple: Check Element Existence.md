@@ -10,8 +10,16 @@ To write a Python program that checks if the element `'n'` and the element `8` e
 4. Print the results.
 
 ## 🧾 Program
-Add code here
+```
+x = ('p', 'y', 't', 'h', 'o', 'n', 3, 8, 10)
 
+print('n' in x)
+print(8 in x)
+```
 ## Output
-
+```
+True
+True
+```
 ## Result
+The program successfully uses the in membership operator to verify that both 'n' and 8 exist in the tuple x, returning True for each check.
