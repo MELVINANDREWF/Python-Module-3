@@ -10,16 +10,9 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 ```
-n = int(input("Enter the number of elements: "))
-numbers = []
+numbers = [10, 20, 30, 40, 50]
 
-for i in range(n):
-    value = int(input(f"Enter element {i + 1}: "))
-    numbers.append(value)
-
-total = 0
-for num in numbers:
-    total += num
+total = sum(numbers)
 
 print("List:", numbers)
 print("Sum of all elements:", total)
@@ -28,14 +21,8 @@ print("Sum of all elements:", total)
 ```
 ## Output
 ```
-Enter the number of elements: 4
-Enter element 1: 5
-Enter element 2: 15
-Enter element 3: 25
-Enter element 4: 35
-List: [5, 15, 25, 35]
-Sum of all elements: 80
-
+List: [10, 20, 30, 40, 50]
+Sum of all elements: 150
 ```
 
 ## Result
