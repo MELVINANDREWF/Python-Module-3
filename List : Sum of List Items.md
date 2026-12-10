@@ -27,7 +27,7 @@ print("Sum of all elements:", total)
 
 ```
 ## Output
-
+```
 Enter the number of elements: 4
 Enter element 1: 5
 Enter element 2: 15
@@ -36,6 +36,7 @@ Enter element 4: 35
 List: [5, 15, 25, 35]
 Sum of all elements: 80
 
+```
 
 ## Result
 The program successfully calculates the sum of all elements in a list.
