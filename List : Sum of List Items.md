@@ -9,7 +9,7 @@ To write a Python program that calculates the **sum of all elements** in a list.
 3. Print the result.
 
 ## 🧾 Program
-
+```
 n = int(input("Enter the number of elements: "))
 numbers = []
 
@@ -25,7 +25,7 @@ print("List:", numbers)
 print("Sum of all elements:", total)
 
 
-
+```
 ## Output
 
 Enter the number of elements: 4
